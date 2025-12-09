@@ -1,0 +1,112 @@
+a {
+    text-decoration: none;
+}
+
+.hero {
+    min-height: 100vh;
+    width: 100%;
+    margin-top: 70px;
+    background: var( --bg-primary);
+    padding: 120px 0 0;
+    display: flex;
+    align-items: center;
+}
+
+.hero .row {
+    display: flex;
+    align-items: center;
+}
+
+.hero h2 {
+    font-size: 44px;
+    color: var(--heading-color);
+    font-family: var(--ff-raleway);
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-family: var(--ff-roboto);
+    color: var(--fc-primary-40);
+    font-weight: 400;
+    margin-bottom: 30px;
+}
+
+.hero .btn-get-started {
+    color: var(--color-light);
+    background-color: var(--color-primary);
+    font-family: var(--ff-raleway);
+    font-weight: 500;
+    font-size: var(--fs-sm);
+    letter-spacing: 1px;
+    display: inline-block;
+    padding: 12px 36px;
+    border-radius: 50px;
+    transition: 0.5s;
+    box-shadow: 0 8px 28 rgba(0, 0, 0, 0.1);
+}
+
+.hero .btn-watch-video {
+    font-size: var(--fs-base);
+    margin-left: 25px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.5s;
+    color: var(--color-primary);
+}
+
+.btn-watch-video i {
+    color: var(--color-primary);
+    font-size: 32px;
+    line-height: 0;
+    margin-right: 8px;
+    transition: 0.3s;
+}
+
+.hero-img {
+    width: 100%;
+}
+
+.icon-boxes{
+    padding: 0 0 60px;
+}
+
+.hero .icon-box {
+    background-color: var(--color-light);
+    padding: 60px 30px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 8px;
+    z-index: 1;
+    height: 100%;
+    width: 100%;
+    text-align: center;
+    box-shadow: 0 0 29px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease-in-out; 
+    cursor: pointer;
+}
+
+.hero .icon-box:hover {
+    background-color: var(--color-primary);
+    color: var(--color-light);
+}
+
+.hero .icon-box .icon i {
+    font-size: 48px;
+    font-weight: 700;
+    color: var(--color-primary);
+    transition: all 0.3s ease-in-out;
+}
+
+.hero .icon-box h4 a {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--fc-primary);
+    transition: all 0.3s ease-in-out;
+    text-decoration: none;
+}
+
+.hero .icon-box:hover .icon i,
+.hero .icon-box:hover h4 a {
+    color: var(--color-light);
+}

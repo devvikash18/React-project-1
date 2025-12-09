@@ -1,0 +1,98 @@
+.pricing-sec {
+    background-color: var(--color-light);
+    color: var(--fc-primary);
+    padding: 60px 0;
+    scroll-margin-top: 90px;
+}
+
+
+.pricing-item {
+    background-color: var(--color-light);
+    box-shadow: 0px 0px 30px rgba(0, 0, 0, 0.1);
+    padding: 40px 20px;
+    text-align: center;
+    border-radius: 4px;
+    position: relative;
+    overflow: hidden;
+    height: 100%;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-radius: 10px;
+}
+
+.pricing-item:hover {
+    transform: scale(1.08);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+
+.pricing-item h3 {
+    font-weight: 700;
+    font-size: 18px;
+    font-family: var(--ff-raleway);
+    margin-bottom: 15px;
+    color: #20c997;
+}
+
+.price {
+    font-size: 36px;
+    color: var(--fc-primary);
+    font-weight: bold;
+    font-family: var(--ff-raleway);
+}
+
+.price sup {
+    font-size: 20px;
+    top: -15px;
+    left: -3px;
+    position: relative;
+    line-height: 0;
+    vertical-align: baseline;
+}
+
+.price span {
+    color: var(--fc-primary-50), ;
+    font-size: 16px;
+    font-weight: 300;
+}
+
+.pricing-item .icon i {
+    font-size: 48px;
+}
+
+.pricing-item ul {
+    padding: 0;
+    margin: 25px;
+    font-size: 16px;
+    line-height: 26px;
+    text-align: center;
+    list-style: none;
+    color: var(--fc-primary);
+}
+
+.pricing-item ul .na {
+    color: var(--fc-primary-50);
+    text-decoration: line-through;
+}
+
+.pricing-item ul li {
+    padding-bottom: 10px;
+    font-family: var(--ff-roboto);
+}
+
+.btn-buy {
+    display: inline-block;
+    padding: 8px 40px 10px 40px;
+    border-radius: 50px;
+    color: var(--color-primary);
+    font-size: 16px;
+    font-family: var(--ff-raleway);
+    font-weight: 600;
+    transition: all 0.3s ease;
+    border: 1px solid var(--color-primary);
+}
+
+.btn-buy:hover {
+  transform: scale(1.1);
+  background-color: var(--color-primary);
+  color: #fff;
+}

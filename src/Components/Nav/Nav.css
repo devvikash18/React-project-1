@@ -1,0 +1,26 @@
+
+.navbar{
+  padding: 15px 0;
+}
+
+.navbar-brand h1{
+  font-size: 30px;
+  color: var(--fc-primary);
+  font-family: var(--ff-raleway);
+  font-weight: 700;
+}
+
+.navbar-brand h1 span{
+    color: var(--color-primary);
+}
+
+.nav-item a{
+  padding: 18px 15px !important;
+  font-family: var(--ff-poppins);
+  font-size: var(--fs-base);
+  transition: 0.3s;
+}
+
+.nav-link:hover {
+  color:var(--color-primary) !important;
+}
